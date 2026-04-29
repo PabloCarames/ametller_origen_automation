@@ -1,0 +1,37 @@
+# browserstack.yml  ← NUEVO archivo en raíz del proyecto
+buildName: "Ametller Origen - Build"
+projectName: "Ametller Origen Automation"
+buildTag: "regression"
+
+# Credenciales - mejor desde variables de entorno
+userName: "${BROWSERSTACK_USERNAME}"
+accessKey: "${BROWSERSTACK_ACCESS_KEY}"
+
+# Apps subidas a BrowserStack (se obtiene después de subir la app)
+app: "bs://AQUI_VA_EL_APP_ID_QUE_TE_DA_BROWSERSTACK"
+
+platforms:
+  - platformName: android
+    deviceName: "Samsung Galaxy S23"
+    platformVersion: "13.0"
+    
+  - platformName: android
+    deviceName: "Google Pixel 7"
+    platformVersion: "13.0"
+
+  - platformName: ios
+    deviceName: "iPhone 15"
+    platformVersion: "16.0"
+
+# Configuración de sesión
+parallelsPerPlatform: 1
+acceptInsecureCerts: yes
+
+# Opciones BrowserStack
+browserstackOptions:
+  networkLogs: true
+  consoleLogs: "info"
+  deviceLogs: true
+  debug: true              # Activa screenshots automáticos
+  video: true              # Graba vídeo de la sesión
+  appiumLogs: true

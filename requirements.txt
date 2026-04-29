@@ -1,0 +1,16 @@
+# Core
+Appium-Python-Client==3.1.1
+selenium==4.21.0
+browserstack-sdk==1.6.0
+
+# Testing
+pytest==8.2.0
+pytest-xdist==3.5.0        # Ejecución paralela
+pytest-ordering==0.6       # Ordenar tests
+
+# Reporting
+allure-pytest==2.13.5
+
+# Utilities
+python-dotenv==1.0.0       # Variables de entorno
+Faker==24.0.0              # Datos de prueba
